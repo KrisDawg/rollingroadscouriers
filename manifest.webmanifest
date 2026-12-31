@@ -1,0 +1,14 @@
+{
+  "name": "Rolling Roads Couriers — Medical & Pharmacy Courier",
+  "short_name": "Rolling Roads",
+  "description": "Medical & pharmacy courier — Sullivan, Adair & Putnam counties, Missouri.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4eee1",
+  "theme_color": "#0f4a36",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
