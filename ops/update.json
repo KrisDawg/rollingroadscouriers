@@ -1,0 +1,7 @@
+{
+  "versionCode": 17,
+  "versionName": "0.13.0",
+  "apkUrl": "latest.apk",
+  "sha256": "9207dfc466b557adb271d594bef7e1f4db70d5365e66b42509d06cc607de5ef0",
+  "notes": "0.13.0: updates now check the public server (rollingroadscouriers.com/ops/update.json) so they work off home Wi-Fi"
+}
