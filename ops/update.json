@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "0.22.0",
+  "versionCode": 27,
+  "versionName": "0.23.0",
   "apkUrl": "latest.apk",
-  "sha256": "41de743bfdb696d7a7a5b28c29fc92e10bdf0d3ff0710a4db39db1d5cefd0728",
-  "notes": "0.22.0 \u2014 invoice number RRC-YYYY-NNNN on invoice text + PDF (allocated on first Copy/Share, reused on repeats), Net 15 payment note, date line; Mark-paid toggle on the Invoice screen after save; Copy summary line on Invoices"
+  "sha256": "02d3930b8dc391e66675a5f8a0da234a2d8f8bd3640a54b8a10a790677b325ad",
+  "notes": "0.23.0 \u2014 trips get optional client (Mileage ClientPicker; trip card shows client; mileage CSV + day CSV gain client column); Reports Revenue by client includes client-attributed trip miles at the client's $/mi; Home weekly card Copy week summary"
 }
