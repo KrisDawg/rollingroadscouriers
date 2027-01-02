@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "0.16.0",
+  "versionCode": 21,
+  "versionName": "0.17.0",
   "apkUrl": "latest.apk",
-  "sha256": "b9f7435141cdbba388dc53393bbb74dba047b478d10a55f0f7ab643a47981416",
-  "notes": "0.16.0 \u2014 per-client rate book (facility/residential/mile/retainer/after-hours \u00d7); Invoice loads client rates on pick; Share invoice PDF"
+  "sha256": "8bbd7a3f8acf45c84b8edb3d8fc0456a79cbd78f1382bfcd3534f3a4da166c1b",
+  "notes": "0.17.0 \u2014 STAT + after-hours flags on stops (stop screen toggles, Route puts STAT first, flags in stop PDF/stops CSV/day CSV, Home shows \u26a1)"
 }
