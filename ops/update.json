@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "0.14.0",
+  "versionCode": 19,
+  "versionName": "0.15.0",
   "apkUrl": "latest.apk",
-  "sha256": "6a6e8269b9055118139898bf032fadc84732e8754e0bdd3155f48675f813f4e5",
-  "notes": "0.14.0 \u2014 Home: Today dashboard (stops, miles, vehicle) + renewal/oil reminder banner; CSV exports: vehicle log with totals/MPG, all-in-one day CSV (stops+trips+vehicles)"
+  "sha256": "055e5c3b452d73b5a890afa436264b1b5a8d5cf194e9f193086d47d509c4d315",
+  "notes": "0.15.0: Route (today stops + one-tap Google Maps route), Reports (month/last month/all-time miles, $ at $2/mi, vehicle costs, net), Backup & restore (full JSON), new stops auto-fill last vehicle"
 }
