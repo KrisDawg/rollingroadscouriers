@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "0.13.0",
+  "versionCode": 18,
+  "versionName": "0.14.0",
   "apkUrl": "latest.apk",
-  "sha256": "9207dfc466b557adb271d594bef7e1f4db70d5365e66b42509d06cc607de5ef0",
-  "notes": "0.13.0: updates now check the public server (rollingroadscouriers.com/ops/update.json) so they work off home Wi-Fi"
+  "sha256": "6a6e8269b9055118139898bf032fadc84732e8754e0bdd3155f48675f813f4e5",
+  "notes": "0.14.0 \u2014 Home: Today dashboard (stops, miles, vehicle) + renewal/oil reminder banner; CSV exports: vehicle log with totals/MPG, all-in-one day CSV (stops+trips+vehicles)"
 }
