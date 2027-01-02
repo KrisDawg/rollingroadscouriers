@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.18.0",
+  "versionCode": 23,
+  "versionName": "0.19.0",
   "apkUrl": "latest.apk",
-  "sha256": "ab542eb1cb26901ffa56932e1d7cbb852141990fb5f0ef8097414394e8731b31",
-  "notes": "0.18.0 \u2014 Reports: revenue by client + year tax summary (miles, client-rate revenue, vehicle costs by type, standard-mileage comparison, net); Vehicle detail: $/mi, avg MPG, MPG-by-fill trend, last oil change + next due"
+  "sha256": "4818133598e9018da2ab8d437fef986910feb3db0980493b13a1482118c28328",
+  "notes": "0.19.0 \u2014 Home: stops search/filter + day grouping, month picker for stops CSV export (Month CSV), weekly summary card (this 7 days vs last); Home shows per-day headers"
 }
