@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "0.20.0",
+  "versionCode": 25,
+  "versionName": "0.21.0",
   "apkUrl": "latest.apk",
-  "sha256": "ea3065a8bf0ce86b4f67c4a9855eb9def6c2438a9a807bccf585b961420db3ed",
-  "notes": "0.20.0 \u2014 local reminder notifications: daily AlarmManager check of vehicleReminders() (insurance/registration \u226430d, oil change due) \u2192 notification channel + POST_NOTIFICATIONS request (API 33+), boot/package-replaced reschedule, Settings hint when permission off, in-app banner unchanged"
+  "sha256": "072250dc4afc06ebf65be7556763986330b3e63f6a8312a117f489d3405e4414",
+  "notes": "0.21.0 \u2014 invoice records: auto-saved on Copy/Share as RRC-YYYY-NNNN (data/invoices.json), Invoices screen (unpaid total, Paid toggle, delete, CSV export), Reports outstanding line"
 }
