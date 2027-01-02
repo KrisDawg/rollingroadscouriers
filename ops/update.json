@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "0.23.0",
+  "versionCode": 28,
+  "versionName": "0.24.0",
   "apkUrl": "latest.apk",
-  "sha256": "02d3930b8dc391e66675a5f8a0da234a2d8f8bd3640a54b8a10a790677b325ad",
-  "notes": "0.23.0 \u2014 trips get optional client (Mileage ClientPicker; trip card shows client; mileage CSV + day CSV gain client column); Reports Revenue by client includes client-attributed trip miles at the client's $/mi; Home weekly card Copy week summary"
+  "sha256": "f71578bd3dc031dd56ada5a52b4626682e65695840be7223ce39b8e5261d3088",
+  "notes": "0.24.0 \u2014 durable store (atomic writes + .bak recovery + per-record tolerance, debounced IO), invoices + photos/exports ZIP in backup, unit tests (26)"
 }
