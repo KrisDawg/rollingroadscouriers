@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "0.26.0",
+  "versionCode": 31,
+  "versionName": "0.27.0",
   "apkUrl": "latest.apk",
-  "sha256": "3c1592eb57cabdf2631d590d5b94dfff6203da43e626b89cd853c2d8bee8224f",
-  "notes": "0.26.0 \u2014 clientId + residential flag on stops; Reports client-by-id/residential pricing; same-day stop distance; Invoice 'Fill from today'; Mileage 'Fill from today's stops'; odometer from readings only"
+  "sha256": "f015f6e27fa16b40a0c6e9c954a693cfffce68169d6a81ae8bfbdf066e628161",
+  "notes": "0.27.0 \u2014 Mileage: Today's odometer day session (start odometer prefill from last closed day / vehicle odo) + foreground GPS tracker (OdometerService, noise filter, live miles + expected end) + End day writes end odo to vehicle + 30-day history + odometer CSV; odometer days in backup"
 }
