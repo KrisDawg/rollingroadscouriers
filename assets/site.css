@@ -178,6 +178,19 @@ h3{font-family:var(--serif);font-weight:500;letter-spacing:-.01em}
 .band .note,.band p{color:rgba(246,241,229,.86);font-size:14.5px;margin:0;max-width:48ch}
 .band .note a,.band p a{color:var(--mint)}
 
+/* dark-band content blocks (town pages: prose, price card, note box, buttons) */
+.band .prose p,.band .prose ul,.band .prose li{color:rgba(246,241,229,.84)}
+.band .prose p b,.band .prose li b{color:#f6f1e5}
+.band .prose .text-link,.band .prose p a,.band .note-box a{color:var(--mint);border-color:rgba(159,231,200,.45)}
+.band .price-card{border-color:rgba(246,241,229,.24);background:rgba(246,241,229,.06)}
+.band .price-card .pc-k{color:var(--rust-bright)}
+.band .price-card .pc-v{color:#f6f1e5}
+.band .price-card p{color:rgba(246,241,229,.82)}
+.band .note-box{background:rgba(246,241,229,.08);border-left-color:var(--rust-bright);color:rgba(246,241,229,.84)}
+.band .note-box b{color:#f6f1e5}
+.band .btn.primary{background:#f6f1e5;color:var(--green-deep);box-shadow:none}
+.band .btn.primary:hover{background:var(--mint);color:var(--green-deep)}
+
 /* steps */
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
 .steps li{border-top:1px solid var(--line-2);padding-top:18px}
@@ -228,6 +241,12 @@ table.rates tr.main td.price{color:var(--green)}
 
 /* generic two-column + prose */
 .cols2{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 24px}
+.cols3>div{border-top:1px solid var(--line-2);padding-top:14px}
+.cols3 h3{font-size:19.5px;margin:0 0 5px;line-height:1.15}
+.cols3 h3 a{text-decoration:none}
+.cols3 h3 a:hover{color:var(--rust)}
+.cols3 p{margin:0;color:var(--muted);font-size:14px}
 .prose p{color:var(--muted);font-size:15.5px;max-width:66ch;margin:0 0 14px}
 .prose p b{color:var(--ink)}
 .prose h2{margin-bottom:12px}
@@ -317,6 +336,7 @@ table.rates tr.main td.price{color:var(--green)}
   .who{grid-template-columns:1fr 1fr}
   .cov{grid-template-columns:1fr;gap:24px}
   .cols2,.contact-grid{grid-template-columns:1fr}
+  .cols3{grid-template-columns:1fr 1fr}
   .svc-detail{grid-template-columns:1fr;gap:10px}
   .foot-grid{grid-template-columns:1fr 1fr}
 }
@@ -340,6 +360,7 @@ table.rates tr.main td.price{color:var(--green)}
   .svc-grid{grid-template-columns:1fr}
   .price-cards{grid-template-columns:1fr}
   .who{grid-template-columns:1fr}
+  .cols3{grid-template-columns:1fr}
   .foot-grid{grid-template-columns:1fr}
   .quote-form .row2{grid-template-columns:1fr}
   .head-in{flex-direction:column;align-items:flex-start;gap:10px}
@@ -371,6 +392,7 @@ table.rates tr.main td.price{color:var(--green)}
   .band,.contact{background:#fff !important;color:#111 !important}
   .band h2,.contact h2{color:#111 !important}
   .band .note,.band p,.band .towns span,.band .cap{color:#333 !important}
+  .band .prose p,.band .prose ul,.band .prose li,.band .prose p b,.band .prose li b,.band .price-card p,.band .price-card .pc-v,.band .note-box,.band .note-box b,.band .price-card .pc-k{color:#333 !important;background:transparent !important}
   .bigphone{color:#0d5c42 !important}.kicker{color:#0d5c42 !important}
   .map-card{display:none}
   details{break-inside:avoid}
