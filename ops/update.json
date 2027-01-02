@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "0.25.0",
+  "versionCode": 30,
+  "versionName": "0.26.0",
   "apkUrl": "latest.apk",
-  "sha256": "f1ec086b10a097129963f1256409f0be57acb33f7d8094d4c1e6ad42d73d4202",
-  "notes": "0.25.0 \u2014 BackHandler back stack, rememberSaveable screen/stop + pending photo, Home single LazyColumn, Reopen completed stop, delete confirmations (+ photo cleanup), dispatch@ invoice email, Back contentDescription, BootReceiver exported=false, now ticker on resume/midnight, daysUntil off-by-one fix"
+  "sha256": "3c1592eb57cabdf2631d590d5b94dfff6203da43e626b89cd853c2d8bee8224f",
+  "notes": "0.26.0 \u2014 clientId + residential flag on stops; Reports client-by-id/residential pricing; same-day stop distance; Invoice 'Fill from today'; Mileage 'Fill from today's stops'; odometer from readings only"
 }
