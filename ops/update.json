@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "0.19.0",
+  "versionCode": 24,
+  "versionName": "0.20.0",
   "apkUrl": "latest.apk",
-  "sha256": "4818133598e9018da2ab8d437fef986910feb3db0980493b13a1482118c28328",
-  "notes": "0.19.0 \u2014 Home: stops search/filter + day grouping, month picker for stops CSV export (Month CSV), weekly summary card (this 7 days vs last); Home shows per-day headers"
+  "sha256": "ea3065a8bf0ce86b4f67c4a9855eb9def6c2438a9a807bccf585b961420db3ed",
+  "notes": "0.20.0 \u2014 local reminder notifications: daily AlarmManager check of vehicleReminders() (insurance/registration \u226430d, oil change due) \u2192 notification channel + POST_NOTIFICATIONS request (API 33+), boot/package-replaced reschedule, Settings hint when permission off, in-app banner unchanged"
 }
