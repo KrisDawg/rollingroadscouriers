@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "0.24.0",
+  "versionCode": 29,
+  "versionName": "0.25.0",
   "apkUrl": "latest.apk",
-  "sha256": "f71578bd3dc031dd56ada5a52b4626682e65695840be7223ce39b8e5261d3088",
-  "notes": "0.24.0 \u2014 durable store (atomic writes + .bak recovery + per-record tolerance, debounced IO), invoices + photos/exports ZIP in backup, unit tests (26)"
+  "sha256": "f1ec086b10a097129963f1256409f0be57acb33f7d8094d4c1e6ad42d73d4202",
+  "notes": "0.25.0 \u2014 BackHandler back stack, rememberSaveable screen/stop + pending photo, Home single LazyColumn, Reopen completed stop, delete confirmations (+ photo cleanup), dispatch@ invoice email, Back contentDescription, BootReceiver exported=false, now ticker on resume/midnight, daysUntil off-by-one fix"
 }
