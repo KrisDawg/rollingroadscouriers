@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "0.21.0",
+  "versionCode": 26,
+  "versionName": "0.22.0",
   "apkUrl": "latest.apk",
-  "sha256": "072250dc4afc06ebf65be7556763986330b3e63f6a8312a117f489d3405e4414",
-  "notes": "0.21.0 \u2014 invoice records: auto-saved on Copy/Share as RRC-YYYY-NNNN (data/invoices.json), Invoices screen (unpaid total, Paid toggle, delete, CSV export), Reports outstanding line"
+  "sha256": "41de743bfdb696d7a7a5b28c29fc92e10bdf0d3ff0710a4db39db1d5cefd0728",
+  "notes": "0.22.0 \u2014 invoice number RRC-YYYY-NNNN on invoice text + PDF (allocated on first Copy/Share, reused on repeats), Net 15 payment note, date line; Mark-paid toggle on the Invoice screen after save; Copy summary line on Invoices"
 }
