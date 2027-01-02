@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "0.15.0",
+  "versionCode": 20,
+  "versionName": "0.16.0",
   "apkUrl": "latest.apk",
-  "sha256": "055e5c3b452d73b5a890afa436264b1b5a8d5cf194e9f193086d47d509c4d315",
-  "notes": "0.15.0: Route (today stops + one-tap Google Maps route), Reports (month/last month/all-time miles, $ at $2/mi, vehicle costs, net), Backup & restore (full JSON), new stops auto-fill last vehicle"
+  "sha256": "b9f7435141cdbba388dc53393bbb74dba047b478d10a55f0f7ab643a47981416",
+  "notes": "0.16.0 \u2014 per-client rate book (facility/residential/mile/retainer/after-hours \u00d7); Invoice loads client rates on pick; Share invoice PDF"
 }
